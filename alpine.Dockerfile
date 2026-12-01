@@ -23,7 +23,7 @@ ARG UV_VERSION="0.3.1"
 # renovate: datasource=packagist depName=wikimedia/excimer versioning=composer
 ARG EXCIMER_VERSION="1.2.7"
 # renovate: datasource=packagist depName=bsn4/grpc versioning=composer
-ARG GRPC_VERSION="0.4.0"
+ARG GRPC_VERSION="0.5.0"
 ARG user="php"
 ARG uid="900"
 
