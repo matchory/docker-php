@@ -262,6 +262,10 @@ jobs:
           annotations: ${{ steps.meta.outputs.annotations }}
           cache-from: type=gha
           cache-to: type=gha,mode=max
+          # A manual run is meant to pick up Debian security updates the upstream
+          # image doesn't carry yet. With the upstream digest unchanged, the cache
+          # would replay the old `apt-get upgrade` layer and ship the same packages.
+          no-cache-filters: ${{ github.event_name == 'workflow_dispatch' && 'upstream' || '' }}
           provenance: mode=max
           sbom: true
 
