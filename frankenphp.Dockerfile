@@ -46,7 +46,7 @@ FROM upstream AS builder
 # renovate: datasource=packagist depName=phpredis/phpredis versioning=composer
 ARG REDIS_VERSION="6.3.0"
 # renovate: datasource=packagist depName=apcu/apcu versioning=composer
-ARG APCU_VERSION="5.1.28"
+ARG APCU_VERSION="5.2.0"
 # renovate: datasource=packagist depName=pecl/yaml versioning=composer
 ARG YAML_VERSION="2.3.0"
 # renovate: datasource=packagist depName=php-memcached/php-memcached versioning=composer
