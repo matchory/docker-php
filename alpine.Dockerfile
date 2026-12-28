@@ -9,7 +9,7 @@ FROM composer:${COMPOSER_VERSION} AS composer-bin
 FROM php:${PHP_VERSION}-cli-alpine AS upstream
 FROM upstream AS base
 # renovate: datasource=packagist depName=phpredis/phpredis versioning=composer
-ARG REDIS_VERSION="6.3.0"
+ARG REDIS_VERSION="6.4.0"
 # renovate: datasource=packagist depName=apcu/apcu versioning=composer
 ARG APCU_VERSION="5.1.28"
 # renovate: datasource=packagist depName=pecl/yaml versioning=composer
